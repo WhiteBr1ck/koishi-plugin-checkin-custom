@@ -1,22 +1,47 @@
 {
   "name": "koishi-plugin-checkin-custom",
-  "description": "checkin",
-  "version": "0.0.1",
+  "description": "一个高度可配置的、支持多类型打卡和独立排行榜的 Koishi 插件。",
+  "version": "1.0.0",
   "main": "lib/index.js",
   "typings": "lib/index.d.ts",
   "files": [
     "lib",
     "dist"
   ],
+  "author": "WhiteBr1ck <https://github.com/WhiteBr1ck>",
   "license": "MIT",
-  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/WhiteBr1ck/koishi-plugin-checkin-custom.git"
+  },
+  "bugs": {
+    "url": "https://github.com/WhiteBr1ck/koishi-plugin-checkin-custom/issues"
+  },
+  "homepage": "https://github.com/WhiteBr1ck/koishi-plugin-checkin-custom#readme",
   "keywords": [
-    "chatbot",
     "koishi",
-    "plugin"
+    "plugin",
+    "check-in",
+    "punch-card",
+    "calendar",
+    "attendance",
+    "打卡",
+    "签到",
+    "日历"
   ],
-  "devDependencies": {},
   "peerDependencies": {
-    "koishi": "^4.18.7"
+    "koishi": "^4.18.7",
+    "koishi-plugin-puppeteer": "*"
+  },
+  "koishi": {
+    "description": {
+      "zh": "可以自定义的打卡插件！支持多种打卡项目、自定义指令、背景图修改、打卡排行榜。"
+    },
+    "services": {
+      "required": [
+        "database",
+        "puppeteer"
+      ]
+    }
   }
 }
